@@ -1,0 +1,4 @@
+# Uploads directory
+# PDF files will be stored here by the worker
+# This directory is shared between backend-api and backend-worker via Docker volume
+*.pdf
